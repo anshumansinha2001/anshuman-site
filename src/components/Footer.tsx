@@ -1,5 +1,6 @@
 import { ArrowUp } from "lucide-react";
 import { navLinks, profile } from "@/lib/content";
+import { externalRel } from "@/lib/links";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -16,7 +17,7 @@ export function Footer() {
               </span>
             </p>
             <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
-              Technical SEO, programmatic SEO and AI automation, built by someone
+              Technical SEO, AEO/GEO and AI agents that run SEO at scale, built by someone
               who can also read the codebase.
             </p>
           </div>
@@ -34,7 +35,7 @@ export function Footer() {
             <a
               href={profile.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel={externalRel(profile.linkedin)}
               className="text-[13.5px] text-muted transition-colors duration-300 hover:text-fg"
             >
               LinkedIn

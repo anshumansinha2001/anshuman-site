@@ -2,6 +2,7 @@
 
 import { ArrowUpRight, Globe, Lock } from "lucide-react";
 import { projects } from "@/lib/content";
+import { externalRel } from "@/lib/links";
 import { Reveal, SectionHeading } from "./ui";
 
 export function Projects() {
@@ -40,7 +41,7 @@ export function Projects() {
                         <a
                           href={p.href}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel={externalRel(p.href)}
                           className="inline-flex items-center gap-3"
                         >
                           <span className="text-gradient">{p.title}</span>
@@ -74,7 +75,7 @@ export function Projects() {
                       <a
                         href={p.href}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={externalRel(p.href)}
                         className="mt-7 inline-flex items-center gap-2 rounded-full border border-line bg-ink/60 px-4 py-2.5 text-[13px] text-fg transition-all duration-300 hover:border-accent/40 hover:bg-accent/[0.06]"
                       >
                         <Globe className="size-3.5 text-accent/80" />

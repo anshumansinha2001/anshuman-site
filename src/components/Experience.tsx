@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, Award, ChevronDown } from "lucide-react";
+import { ArrowUpRight, Award, ChevronDown, FileText } from "lucide-react";
 import { experience, profile } from "@/lib/content";
+import { externalRel } from "@/lib/links";
 import { Reveal, SectionHeading } from "./ui";
 
 export function Experience() {
@@ -21,14 +22,14 @@ export function Experience() {
           label="Experience"
           title="Where I've done"
           accent="the work"
-          intro="Two and a half years across SaaS in-house and agency-side client work, the kind of range that teaches you what actually moves rankings versus what only looks busy."
+          intro="Over two years across B2B SaaS in-house and agency-side client work, including a promotion within 11 months, the kind of range that teaches you what actually moves rankings versus what only looks busy."
         />
 
         <div className="mt-14">
           {experience.map((job, i) => {
             const isOpen = open === i;
             return (
-              <Reveal key={job.company} delay={0.05 + i * 0.07}>
+              <Reveal key={`${job.company}-${job.role}`} delay={0.05 + i * 0.07}>
                 <article
                   className={`group relative border-t border-line transition-colors duration-500 ${
                     i === experience.length - 1 ? "border-b" : ""
@@ -68,6 +69,11 @@ export function Experience() {
                         <span className="text-muted">{job.location}</span>
                       </span>
 
+                      {/* On phones the date sits under the company, so the title gets the full width. */}
+                      <span className="mt-1.5 block font-mono text-[11px] text-muted sm:hidden">
+                        {job.period}
+                      </span>
+
                       <span className="mt-3 block max-w-2xl text-[14px] leading-relaxed text-muted">
                         {job.blurb}
                       </span>
@@ -87,7 +93,7 @@ export function Experience() {
                     <span className="flex shrink-0 flex-col items-end gap-4 pt-1">
                       <time
                         dateTime={job.startDate}
-                        className="font-mono text-[11px] whitespace-nowrap text-muted"
+                        className="hidden font-mono text-[11px] whitespace-nowrap text-muted sm:block"
                       >
                         {job.period}
                       </time>
@@ -118,16 +124,58 @@ export function Experience() {
                     <div className="overflow-hidden">
                       <div className="grid gap-3 pb-8 sm:pl-[3.25rem]">
                         <ul className="grid gap-3 sm:grid-cols-2">
-                          {job.points.map((point) => (
-                            <li
-                              key={point}
-                              className="flex gap-3 rounded-xl border border-line/60 bg-ink-2/30 p-4 text-[13.5px] leading-relaxed text-muted"
-                            >
-                              <span className="mt-[0.45rem] size-1.5 shrink-0 rounded-full bg-accent/70" />
-                              {point}
-                            </li>
-                          ))}
+                          {job.points.map((point) => {
+                            // "Content agent: ..." -> emphasise the short lead-in label.
+                            const m = point.match(/^([^:]{3,32}):\s(.+)$/);
+                            return (
+                              <li
+                                key={point}
+                                className="flex gap-3 rounded-xl border border-line/60 bg-ink-2/30 p-4 text-[13.5px] leading-relaxed text-muted"
+                              >
+                                <span className="mt-[0.45rem] size-1.5 shrink-0 rounded-full bg-accent/70" />
+                                <span>
+                                  {m ? (
+                                    <>
+                                      <strong className="font-medium text-fg">
+                                        {m[1]}:
+                                      </strong>{" "}
+                                      {m[2]}
+                                    </>
+                                  ) : (
+                                    point
+                                  )}
+                                </span>
+                              </li>
+                            );
+                          })}
                         </ul>
+
+                        {job.feature && (
+                          <a
+                            href={job.feature.href}
+                            target="_blank"
+                            rel={externalRel(job.feature.href)}
+                            className="group/feature flex items-start justify-between gap-4 rounded-xl border border-accent/20 bg-accent/[0.04] p-4 transition-colors duration-300 hover:border-accent/40 hover:bg-accent/[0.07] sm:items-center sm:p-5"
+                          >
+                            <span className="flex items-start gap-3 sm:items-center">
+                              <span className="grid size-9 shrink-0 place-items-center rounded-lg border border-line bg-ink/70 text-accent">
+                                <FileText className="size-4" />
+                              </span>
+                              <span>
+                                <span className="block font-mono text-[10.5px] uppercase tracking-[0.18em] text-accent">
+                                  {job.feature.label}
+                                </span>
+                                <span className="mt-1 block text-[15px] font-medium text-fg">
+                                  {job.feature.title}
+                                </span>
+                                <span className="mt-0.5 block font-mono text-[11px] text-muted">
+                                  {job.feature.detail}
+                                </span>
+                              </span>
+                            </span>
+                            <ArrowUpRight className="mt-1 size-4 shrink-0 text-muted transition-all duration-300 group-hover/feature:translate-x-0.5 group-hover/feature:-translate-y-0.5 group-hover/feature:text-accent sm:mt-0" />
+                          </a>
+                        )}
 
                         {job.recognition && (
                           <figure className="relative grid items-center gap-6 overflow-hidden rounded-2xl border border-accent/20 bg-gradient-to-br from-accent/[0.06] via-ink-2/40 to-accent-2/[0.05] p-5 sm:grid-cols-[180px_1fr] sm:p-6 lg:grid-cols-[210px_1fr] lg:gap-8">

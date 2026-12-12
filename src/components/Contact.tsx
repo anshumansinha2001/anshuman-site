@@ -3,6 +3,7 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 import { LinkedInIcon } from "./icons";
 import { profile } from "@/lib/content";
+import { externalRel } from "@/lib/links";
 import { Reveal, SectionLabel } from "./ui";
 
 const channels = [
@@ -88,7 +89,7 @@ export function Contact() {
                 <a
                   href={profile.linkedin}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={externalRel(profile.linkedin)}
                   className="inline-flex items-center gap-2 rounded-full border border-line bg-ink/50 px-7 py-4 text-sm text-fg backdrop-blur transition-colors duration-300 hover:border-accent/40"
                 >
                   <LinkedInIcon className="size-3.5 text-accent/80" />
@@ -104,7 +105,7 @@ export function Contact() {
                 <a
                   href={c.href}
                   target={c.href.startsWith("http") ? "_blank" : undefined}
-                  rel={c.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  rel={c.href.startsWith("http") ? externalRel(c.href) : undefined}
                   className="group flex h-full items-center gap-4 bg-ink/85 px-5 py-5 transition-colors duration-500 hover:bg-ink-3/70"
                 >
                   <span className="grid size-9 shrink-0 place-items-center rounded-lg border border-line bg-ink-2/70 text-accent transition-colors duration-500 group-hover:border-accent/40">

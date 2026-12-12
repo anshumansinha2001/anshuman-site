@@ -40,6 +40,7 @@ export const metadata: Metadata = {
   applicationName: `${profile.name} Portfolio`,
   keywords: [
     "Anshuman Sinha",
+    "AI SEO Engineer",
     "SEO Specialist",
     "SEO Specialist Bengaluru",
     "Technical SEO",
@@ -51,6 +52,7 @@ export const metadata: Metadata = {
     "Generative Engine Optimization",
     "AI Search Optimization",
     "SEO Automation",
+    "Model Context Protocol",
     "AI Agents",
     "Next.js SEO",
     "SEO Consultant India",

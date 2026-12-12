@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Anshuman Sinha | SEO Specialist & Engineer";
+export const alt = "Anshuman Sinha | AI SEO Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -79,7 +79,7 @@ export default async function OpengraphImage() {
                   background: "#c9f24d",
                 }}
               />
-              SEO Specialist &amp; Engineer
+              AI SEO Engineer
             </div>
 
             <div
@@ -103,7 +103,7 @@ export default async function OpengraphImage() {
                 color: "#98a0aa",
               }}
             >
-              Technical SEO · Programmatic SEO · AEO / GEO · AI Automation
+              Technical & Programmatic SEO · AEO / GEO · AI Agents
             </div>
 
             <div
@@ -113,7 +113,7 @@ export default async function OpengraphImage() {
                 gap: 14,
               }}
             >
-              {["Bengaluru, India", "2.5+ years", "10x lead growth"].map((t) => (
+              {["Bengaluru, India", "2+ years", "80% organic growth"].map((t) => (
                 <div
                   key={t}
                   style={{

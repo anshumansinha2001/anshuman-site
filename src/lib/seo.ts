@@ -15,13 +15,13 @@ export const siteUrl = "https://anshumansinha.site";
 /** Canonical homepage URL, with the trailing slash the root path resolves to. */
 export const siteHome = `${siteUrl}/`;
 
-export const siteTitle = "Anshuman Sinha | SEO Specialist & Engineer";
+export const siteTitle = "Anshuman Sinha | AI SEO Engineer";
 
 /** Bump when the page content meaningfully changes; feeds ProfilePage.dateModified. */
-export const siteLastUpdated = "2026-09-01";
+export const siteLastUpdated = "2026-12-12";
 
 export const siteDescription =
-  "Anshuman Sinha is an SEO Specialist and Computer Science Engineer in Bengaluru, India, working across technical SEO, programmatic SEO, SaaS SEO, AEO/GEO and AI automation that grows organic search.";
+  "Anshuman Sinha is an AI SEO Engineer in Bengaluru, India: technical and programmatic SEO, AEO/GEO and AI agents that run SEO at scale for B2B SaaS.";
 
 const id = (fragment: string) => `${siteUrl}/#${fragment}`;
 
@@ -34,7 +34,7 @@ const person = {
   name: profile.name,
   givenName: profile.first,
   familyName: profile.last,
-  jobTitle: "SEO Specialist",
+  jobTitle: "AI SEO Engineer",
   description: profile.summary[0],
   url: siteHome,
   image: {
@@ -44,7 +44,7 @@ const person = {
     contentUrl: `${siteUrl}/anshuman-sinha.jpg`,
     width: 746,
     height: 746,
-    caption: `${profile.name}, SEO Specialist based in Bengaluru, India`,
+    caption: `${profile.name}, AI SEO Engineer based in Bengaluru, India`,
   },
   email: `mailto:${profile.email}`,
   address: {
@@ -64,9 +64,14 @@ const person = {
     { "@type": "Language", name: "English" },
     { "@type": "Language", name: "Hindi" },
   ],
+  award: experience.flatMap((job) =>
+    job.recognition
+      ? [`${job.recognition.award}, ${job.company} ${job.recognition.program} (${job.recognition.year})`]
+      : [],
+  ),
   hasOccupation: {
     "@type": "Occupation",
-    name: "SEO Specialist",
+    name: "AI SEO Engineer",
     occupationalCategory: "13-1161.00",
     skills: profile.disciplines.join(", "),
     occupationLocation: {

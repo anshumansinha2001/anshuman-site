@@ -1,8 +1,9 @@
 # Anshuman Sinha
 
-> SEO Specialist and Computer Science Engineer based in Bengaluru, India. 2.5+ years
-> across technical SEO, programmatic SEO, SaaS SEO, content strategy, AEO/GEO and
-> SEO automation. Builds AI agents that take over repetitive SEO work.
+> AI SEO Engineer based in Bengaluru, India, with 2+ years of B2B SaaS SEO
+> experience and a Bachelor's in Computer Science Engineering. Combines
+> technical, programmatic and international SEO with AEO/GEO strategy, and
+> builds AI agents that run SEO at scale.
 
 Site: https://anshumansinha.site
 Contact: anshumansinha2001@gmail.com
@@ -10,42 +11,59 @@ LinkedIn: https://www.linkedin.com/in/theanshumansinha
 
 ## Current role
 
-- SEO Specialist at Wisemonk, May 2025 - present.
-  Owns technical, on-page, programmatic, off-page and content SEO. Helped grow
-  monthly lead generation from single digits to double digits.
-  Received Wisemonk's Spot Recognition award ("Process Builder") for building
-  the AI-powered SEO agent the whole team now runs writing, audits and
-  publishing through every day.
+- SEO Specialist at Wisemonk (https://www.wisemonk.io/), Apr 2026 - present.
+  Wisemonk is an India-native Employer of Record serving 300+ global companies.
+  Promoted from SEO Executive after 11 months; works directly with the CEO on
+  growth automation.
+  - Built and deployed three custom AI agents on Google Cloud using Claude Code:
+    a multi-agent content pipeline (raised capacity from 2 to 10+ articles per
+    team member per day), a B2B outbound agent connecting Apollo and Smartlead
+    via MCP, and an off-page SEO agent that secured 20+ live content
+    collaborations with mutual brand mentions in six months.
+  - Led AEO/GEO, raising AI brand visibility from 40% to 70% in 12 months
+    (tracked in Ahrefs Brand Radar).
+  - Published original research from a 35-question survey of 200+ AI engineers
+    in India: What India's Top AI Engineers Want From Global Employers (2026),
+    https://www.wisemonk.io/research/india-ai-engineer-hiring-report
+  - Received Wisemonk's Spot Recognition award ("Process Builder", Aug 2026)
+    from the CEO for an AI SEO workflow the whole team uses daily.
 
 ## Previous roles
 
-- SEO Executive at Punt Partners, Nov 2024 - May 2025. Client-side SEO including
-  VisitHealth and UltraTech, plus YouTube channel SEO.
+- SEO Executive at Wisemonk, May 2025 - Mar 2026. Second member of the founding
+  marketing team. Shipped 100+ ICP-focused programmatic SEO pages for US, UK and
+  European search demand.
+- Across both Wisemonk roles: contributed to 80% growth in non-India organic
+  traffic and helped lift monthly leads from single to double digits.
+- SEO Executive (Internship) at Punt Partners, Nov 2024 - May 2025. On-page SEO
+  for VisitHealth and UltraTech, plus client YouTube channel SEO.
 - SEO Intern at Digital Corsel, Oct 2024 - Nov 2024.
 
 ## What he does
 
 - Technical SEO: crawlability, indexation, site architecture, Core Web Vitals,
   structured data, internal linking, implemented directly in the codebase.
-- Programmatic SEO: template and data driven pages built to scale into thousands
-  of URLs without becoming thin content.
-- AEO / GEO: structuring content and entities so answer engines and AI search
-  surfaces cite the source.
-- AI automation: AI content production agents and AI email outreach agents for
-  link building.
+- Programmatic SEO: template and data driven pages built to scale without
+  becoming thin content.
+- AEO / GEO: LLM-friendly content, original research and brand mentions so
+  answer engines and AI search surfaces cite the source.
+- AI agents and SEO automation: multi-agent content pipelines, outreach over
+  MCP, keyword prioritization and rank tracking, with humans in the loop.
 - Content strategy: keyword research, search intent mapping, content gap
   analysis, topical clusters.
 - SEO engineering: Next.js and React builds that are search-ready on day one.
 
 ## Projects
 
+- GanAIsh: AI SEO agent for the Wisemonk SEO team, deployed on Google Cloud
+  Run. Runs keyword research, content writing, work assignment and rank
+  tracking, using Google Search Console, GA4, Ahrefs, DataForSEO, Sanity CMS
+  and the Claude API.
 - GrowthHasten (https://app.growthhasten.com/): SEO intelligence product. Crawls
   a website, runs 141 deterministic audit checks, joins the findings to Google
   Search Console and GA4 data, and ranks what to fix first in an Action Center
   that verifies fixes. Also ships shareable reports, an MCP server for AI
   assistants and the Hasten LinkLens Chrome extension.
-- AI-Powered SEO Automation: AI content writing and email campaign systems
-  built into a working SEO process.
 - Influnca (https://www.influnca.com/): influencer and brand platform, built
   and shipped with SEO-first architecture.
 - PatnaitesMedia (https://patnaitesmedia.com/): SEO-ready news and media site
@@ -56,7 +74,7 @@ LinkedIn: https://www.linkedin.com/in/theanshumansinha
 - B.E. Computer Science, Visvesvaraya Technological University (VTU), 2020-2024,
   CGPA 8.0/10.
 - Dynamic Digital Marketing Program, National Institute of Digital Marketing,
-  Bangalore, 2024.
+  Bengaluru, 2024.
 - SEO Certification, HubSpot Academy.
 - Fundamentals of Digital Marketing, Google Digital Garage.
 - Full-Stack Web Development, Udemy.
@@ -64,9 +82,11 @@ LinkedIn: https://www.linkedin.com/in/theanshumansinha
 
 ## Technical stack
 
-Next.js, React.js, Node.js, Express.js, MongoDB, JavaScript, Tailwind CSS, REST
-APIs, server-side rendering, Open Graph. Tooling: Google Search Console, Google
-Analytics.
+JavaScript, TypeScript, Next.js, React, Node.js, Express.js, REST APIs,
+Supabase, PostgreSQL, MongoDB, Tailwind CSS. AI: Claude API, Model Context
+Protocol (MCP), multi-agent workflows, prompt engineering. Tooling: Google
+Search Console, GA4, Ahrefs, Ahrefs Brand Radar, DataForSEO, Sanity CMS,
+Apollo, Smartlead, GitHub, Google Cloud Platform, Vercel, Claude Code.
 
 ## Languages
 

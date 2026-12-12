@@ -61,7 +61,7 @@ export function About() {
                   <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
                     Focus
                   </span>
-                  <span className="text-sm">SaaS &amp; product SEO</span>
+                  <span className="text-sm">B2B SaaS SEO &amp; AI search</span>
                 </div>
                 <div className="flex items-baseline justify-between">
                   <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">

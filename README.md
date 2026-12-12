@@ -1,6 +1,6 @@
 # Anshuman Sinha Portfolio
 
-Premium personal portfolio for **Anshuman Sinha**, SEO Specialist & Computer Science Engineer (Bengaluru, India).
+Premium personal portfolio for **Anshuman Sinha**, AI SEO Engineer (Bengaluru, India).
 
 Built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4** and **Motion**.
 

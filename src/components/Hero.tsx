@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { ArrowDownRight, ArrowUpRight, Mail, MapPin } from "lucide-react";
 import { LinkedInIcon } from "./icons";
 import { profile, stats } from "@/lib/content";
+import { externalRel } from "@/lib/links";
 
 const easeOutExpo = [0.16, 1, 0.3, 1] as const;
 
@@ -121,7 +122,7 @@ export function Hero() {
               <a
                 href={profile.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel={externalRel(profile.linkedin)}
                 className="inline-flex items-center gap-2 transition-colors hover:text-fg"
               >
                 <LinkedInIcon className="size-3 text-accent/70" />
@@ -144,7 +145,7 @@ export function Hero() {
                 <div className="relative aspect-square">
                   <Image
                     src="/anshuman-sinha.jpg"
-                    alt="Anshuman Sinha, SEO Specialist based in Bengaluru, India"
+                    alt="Anshuman Sinha, AI SEO Engineer based in Bengaluru, India"
                     fill
                     priority
                     sizes="(max-width: 1024px) 384px, 460px"
